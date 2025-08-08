@@ -1,0 +1,22 @@
+# Environnement virtuel
+venv/
+ENV/
+env/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers temporaires / logs
+*.log
+*.sqlite3
+
+# Fichiers de configuration locaux
+.env
+instance/
+
+# Cache d’éditeur
+.vscode/
+.idea/
